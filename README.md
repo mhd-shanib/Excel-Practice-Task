@@ -77,22 +77,6 @@ The projects focus on Excel formulas, data cleaning, data analysis, lookup funct
 5. Improve problem-solving and analytical skills.
 6. Understand real-world applications of Excel in data analysis.
 
-## 👨‍💻 About Me
-
-I am a BCA graduate aspiring to build my career as a **Data Analyst**.
-
-I am continuously improving my technical and analytical skills through practical projects and hands-on learning.
-
-My current technical skills include:
-
-- Microsoft Excel
-- SQL
-- Power BI
-- Tableau
-- Python
-- Data Visualization
-- Dashboard Development
-
 ## ⭐ Connect With Me
 
 I welcome feedback, suggestions, and opportunities to learn and grow in the field of Data Analytics.
